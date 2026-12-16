@@ -1,0 +1,186 @@
+import {
+  Profile,
+  Gig,
+  Project,
+  Proposal,
+  Conversation,
+  Message,
+  CustomOffer,
+  Order,
+  OrderActivity,
+  Review,
+  Notification,
+  VerificationRequest,
+  Report,
+  Category,
+  University,
+} from '../types';
+
+export const INITIAL_UNIVERSITIES: University[] = [
+  {
+    id: 'u-1',
+    name: 'University of Ibadan',
+    code: 'UI',
+    email_domains: ['@ui.edu.ng', '@stu.ui.edu.ng'],
+    state: 'Oyo',
+    country: 'Nigeria',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'u-2',
+    name: 'Obafemi Awolowo University',
+    code: 'OAU',
+    email_domains: ['@oauife.edu.ng', '@student.oauife.edu.ng'],
+    state: 'Osun',
+    country: 'Nigeria',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'u-3',
+    name: 'University of Lagos',
+    code: 'UNILAG',
+    email_domains: ['@unilag.edu.ng', '@live.unilag.edu.ng'],
+    state: 'Lagos',
+    country: 'Nigeria',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+];
+
+export const INITIAL_CATEGORIES: Category[] = [
+  {
+    id: 'c-1',
+    name: 'Graphics & Design',
+    slug: 'graphics-design',
+    description: 'Logo design, brand identity, flyers, and illustrations',
+    icon: 'Palette',
+    subcategories: ['Logo Design', 'Brand Identity', 'Flyer & Posters', 'Social Media Graphics', 'UI/UX Design', 'Illustration'],
+    sort_order: 1,
+    is_active: true,
+  },
+  {
+    id: 'c-2',
+    name: 'Website Design',
+    slug: 'website-design',
+    description: 'Figma prototypes, web layouts, and landing page designs',
+    icon: 'Layout',
+    subcategories: ['Figma Design', 'Landing Pages', 'Responsive Web Design', 'E-commerce UI'],
+    sort_order: 2,
+    is_active: true,
+  },
+  {
+    id: 'c-3',
+    name: 'Web & App Development',
+    slug: 'web-app-development',
+    description: 'Frontend, full-stack, mobile apps, and custom web tools',
+    icon: 'Code',
+    subcategories: ['Frontend Development', 'Full-stack Web Apps', 'Mobile App Development', 'WordPress', 'API Integration', 'Bug Fixes'],
+    sort_order: 3,
+    is_active: true,
+  },
+  {
+    id: 'c-4',
+    name: 'Writing & Content',
+    slug: 'writing-content',
+    description: 'Articles, blog posts, copywriting, and academic writing',
+    icon: 'PenTool',
+    subcategories: ['Articles & Blog Posts', 'Copywriting', 'Resume & CV Writing', 'Proofreading & Editing', 'Technical Writing'],
+    sort_order: 4,
+    is_active: true,
+  },
+  {
+    id: 'c-5',
+    name: 'Video & Animation',
+    slug: 'video-animation',
+    description: 'Video editing, motion graphics, intros, and Reels/TikToks',
+    icon: 'Video',
+    subcategories: ['Video Editing', 'Motion Graphics', 'Short-form Video / TikTok', 'Subtitles & Captions', 'Animated Explainers'],
+    sort_order: 5,
+    is_active: true,
+  },
+  {
+    id: 'c-6',
+    name: 'Photography',
+    slug: 'photography',
+    description: 'Event photography, portraits, product shoots, and editing',
+    icon: 'Camera',
+    subcategories: ['Campus Photography', 'Portrait Shoots', 'Product Photography', 'Photo Retouching'],
+    sort_order: 6,
+    is_active: true,
+  },
+  {
+    id: 'c-7',
+    name: 'Digital Marketing',
+    slug: 'digital-marketing',
+    description: 'SEO, paid ads, campaign strategy, and growth marketing',
+    icon: 'TrendingUp',
+    subcategories: ['Search Engine Optimization', 'Paid Ads & PPC', 'Marketing Strategy', 'Email Marketing'],
+    sort_order: 7,
+    is_active: true,
+  },
+  {
+    id: 'c-8',
+    name: 'Social Media Management',
+    slug: 'social-media-management',
+    description: 'Content calendar, community management, and page growth',
+    icon: 'Share2',
+    subcategories: ['Instagram Management', 'X / Twitter Growth', 'LinkedIn Profile Optimization', 'Content Creation'],
+    sort_order: 8,
+    is_active: true,
+  },
+  {
+    id: 'c-9',
+    name: 'Business & Virtual Assistance',
+    slug: 'business-virtual-assistance',
+    description: 'Data entry, research, admin support, and presentations',
+    icon: 'Briefcase',
+    subcategories: ['Virtual Assistant', 'Data Entry & Cleaning', 'PowerPoint / Pitch Decks', 'Market Research'],
+    sort_order: 9,
+    is_active: true,
+  },
+  {
+    id: 'c-10',
+    name: 'Tutoring & Academic Support',
+    slug: 'tutoring-academic-support',
+    description: 'Peer tutoring, coding lessons, math, and exam prep',
+    icon: 'GraduationCap',
+    subcategories: ['Programming Tutoring', 'Mathematics & Stats', 'Science & Engineering', 'Language Learning'],
+    sort_order: 10,
+    is_active: true,
+  },
+  {
+    id: 'c-11',
+    name: 'Fashion & Creative Services',
+    slug: 'fashion-creative-services',
+    description: 'Custom tailoring, styling, crafts, and campus trends',
+    icon: 'Sparkles',
+    subcategories: ['Custom Clothing & Alterations', 'Fashion Styling', 'Beadwork & Crafts', 'Campus Merch'],
+    sort_order: 11,
+    is_active: true,
+  },
+  {
+    id: 'c-12',
+    name: 'Other Services',
+    slug: 'other-services',
+    description: 'Audio transcription, campus deliveries, and special tasks',
+    icon: 'MoreHorizontal',
+    subcategories: ['Audio Transcription', 'Event Planning', 'Survey Distribution', 'Miscellaneous'],
+    sort_order: 12,
+    is_active: true,
+  },
+];
+
+// Production state: Clean slate with zero demo accounts or fake gigs
+export const INITIAL_PROFILES: Profile[] = [];
+export const INITIAL_GIGS: Gig[] = [];
+export const INITIAL_PROJECTS: Project[] = [];
+export const INITIAL_PROPOSALS: Proposal[] = [];
+export const INITIAL_CONVERSATIONS: Conversation[] = [];
+export const INITIAL_MESSAGES: Message[] = [];
+export const INITIAL_ORDERS: Order[] = [];
+export const INITIAL_ORDER_ACTIVITIES: OrderActivity[] = [];
+export const INITIAL_REVIEWS: Review[] = [];
+export const INITIAL_NOTIFICATIONS: Notification[] = [];
+export const INITIAL_VERIFICATIONS: VerificationRequest[] = [];
